@@ -1,14 +1,14 @@
 # 个人所得税 App · V3 发布镜像
 
-当前 Android 版本：**V3.1.3（versionCode 59）**
+当前 Android 版本：**V3.1.4（versionCode 60）**
 
 ## 下载
 
-- [本仓库 GitHub Release](https://github.com/geshuiapp/geshui2026/releases/tag/v3.1.3)
-- 蓝奏云：<https://wwbtq.lanzoub.com/io9OR4kbeq7i>，下载密码：`8888`
+- [本仓库 GitHub Release](https://github.com/geshuiapp/geshui2026/releases/tag/v3.1.4)
+- 蓝奏云：<https://wwbtq.lanzoub.com/ipAua4kem9rc>，下载密码：`8888`
 - 在线下载站：<https://geshuiapp.github.io/geshui2027/>
-- 主发布仓库：<https://github.com/geshuiapp/geshui2027/releases/tag/v3.1.3>
-- Gitee 发布页：<https://gitee.com/geshuiapp/geshui2027/releases/tag/v3.1.3>
+- 主发布仓库：<https://github.com/geshuiapp/geshui2027/releases/tag/v3.1.4>
+- Gitee 发布页：<https://gitee.com/geshuiapp/geshui2027/releases/tag/v3.1.4>
 
 GitHub Release 附件与主仓库为同一个 Android arm64 安装包。
 
