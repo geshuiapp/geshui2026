@@ -10,7 +10,6 @@
 - 蓝奏云：<https://wwbtq.lanzoub.com/irogg4l1rlqb>，下载密码：`8888`
 - 在线下载站：<https://geshuiapp.github.io/geshui2027/>
 - 主发布仓库：<https://github.com/geshuiapp/geshui2027/releases/tag/v3.1.6>
-- Gitee 发布页：<https://gitee.com/geshuiapp/geshui2027/releases/tag/v3.1.6>
 
 GitHub Release 附件与主仓库为同一个 Android arm64 安装包。
 
