@@ -7,7 +7,7 @@
 ## 下载
 
 - [本仓库 GitHub Release](https://github.com/geshuiapp/geshui2026/releases/tag/v3.1.6)
-- 蓝奏云：<https://wwbtq.lanzoub.com/ibHf14ket0pi>，下载密码：`8888`
+- 蓝奏云：<https://wwbtq.lanzoub.com/irogg4l1rlqb>，下载密码：`8888`
 - 在线下载站：<https://geshuiapp.github.io/geshui2027/>
 - 主发布仓库：<https://github.com/geshuiapp/geshui2027/releases/tag/v3.1.6>
 - Gitee 发布页：<https://gitee.com/geshuiapp/geshui2027/releases/tag/v3.1.6>
