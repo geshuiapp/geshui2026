@@ -2,14 +2,14 @@
 
 ![个人税费最新标识](brand-mark.png)
 
-当前 Android 版本：**V3.1.7（versionCode 63）**
+当前 Android 版本：**V3.1.8（versionCode 64）**
 
 ## 下载
 
-- [本仓库 GitHub Release](https://github.com/geshuiapp/geshui2026/releases/tag/v3.1.7)
-- 蓝奏云：<https://wwbtq.lanzoub.com/iP7wU4lgosxc>，下载密码：`8888`
+- [本仓库 GitHub Release](https://github.com/geshuiapp/geshui2026/releases/tag/v3.1.8)
+- 蓝奏云：<https://wwbtq.lanzoub.com/i9zVS4lgvkpi>，下载密码：`8888`
 - 在线下载站：<https://geshuiapp.github.io/geshui2027/>
-- 主发布仓库：<https://github.com/geshuiapp/geshui2027/releases/tag/v3.1.7>
+- 主发布仓库：<https://github.com/geshuiapp/geshui2027/releases/tag/v3.1.8>
 
 GitHub Release 附件与主仓库为同一个 Android arm64 安装包。
 
